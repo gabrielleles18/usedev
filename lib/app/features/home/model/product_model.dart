@@ -49,7 +49,7 @@ class ProductModel {
     data['title'] = title;
     data['price'] = price;
     data['description'] = description;
-    data['categoryId'] = 1;
+    data['categoryId'] = 21;
     data['images'] = images;
     return data;
   }
